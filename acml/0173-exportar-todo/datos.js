@@ -77,10 +77,10 @@ window.MISION = {
     {
       "id": "substack",
       "nombre": "Substack",
-      "via": "Ajustes de la publicación → Exportar. Una por publicación",
-      "formato": "ZIP con posts.csv, un HTML por entrada, CSV de estadísticas de cada envío y la lista de suscriptores",
-      "trae": "Artículos, podcasts y páginas, y la lista de suscriptores",
-      "falta": "En el export normal, las notas, los comentarios y las imágenes. Por la solicitud RGPD llegó todo eso en dos días; queda sin contestar cuánto tiempo conservan lo borrado",
+      "via": "Ajustes de la publicación → Exportar (una por publicación), y por correo, con una solicitud RGPD, lo que el export no trae",
+      "formato": "Export: ZIP con posts.csv, un HTML por entrada, CSV de estadísticas y suscriptores. Solicitud RGPD: un CSV de notas, comentarios e imágenes y un ZIP cifrado con las imágenes",
+      "trae": "Artículos, podcasts, páginas y suscriptores en el export; notas, respuestas, comentarios e imágenes subidas por la solicitud RGPD, entregados en dos días",
+      "falta": "Solo la respuesta a cuánto tiempo conservan lo que se borra",
       "estado": "ambar",
       "estadoTexto": "Entregado; falta una respuesta",
       "ultimoExport": "2026-11-13"
