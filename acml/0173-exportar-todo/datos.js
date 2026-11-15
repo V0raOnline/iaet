@@ -80,10 +80,10 @@ window.MISION = {
       "via": "Ajustes de la publicación → Exportar. Una por publicación",
       "formato": "ZIP con posts.csv, un HTML por entrada, CSV de estadísticas de cada envío y la lista de suscriptores",
       "trae": "Artículos, podcasts y páginas, y la lista de suscriptores",
-      "falta": "Las notas, los comentarios y las imágenes de los posts (los HTML las enlazan al CDN de Substack)",
-      "estado": "rojo",
-      "estadoTexto": "Solicitud formal enviada",
-      "ultimoExport": "2026-10-20"
+      "falta": "En el export normal, las notas, los comentarios y las imágenes. Por la solicitud RGPD llegó todo eso en dos días; queda sin contestar cuánto tiempo conservan lo borrado",
+      "estado": "ambar",
+      "estadoTexto": "Entregado; falta una respuesta",
+      "ultimoExport": "2026-11-13"
     }
   ],
   "plazos": [
@@ -324,6 +324,12 @@ window.MISION = {
       "texto": "Acuse automático del equipo «Standards & Enforcement»: el buzón de privacidad lo lleva moderación. Sin número de caso"
     },
     {
+      "fecha": "2026-11-13",
+      "prov": "substack",
+      "tipo": "respuesta",
+      "texto": "Respuesta en dos días: un CSV con 1.854 notas (respuestas incluidas), 321 comentarios y el listado de imágenes, y un zip con 1.049 de las 1.051 imágenes subidas. Entregan hasta lo moderado, con su estado. No contestan cuánto tiempo conservan lo borrado"
+    },
+    {
       "fecha": "2026-11-12",
       "prov": "chatgpt",
       "tipo": "respuesta",
@@ -382,6 +388,24 @@ window.MISION = {
       "prov": "chatgpt",
       "tipo": "hallazgo",
       "texto": "Dos vistas de OpenAI que no coinciden: la imagen de prueba del proyecto «Solo proyecto» aparece en «Mis imágenes» (/images) y no en la biblioteca. El export sigue a la biblioteca"
+    },
+    {
+      "fecha": "2026-11-13",
+      "prov": "chatgpt",
+      "tipo": "hallazgo",
+      "texto": "Tercer hueco: 88 archivos de la biblioteca, sin borrar, que el export cita en su inventario y no trae. Se abren en la web. No es el ajuste «Solo proyecto»: 43 vienen de chats normales. Son imágenes subidas y generadas, fichas y un audio"
+    },
+    {
+      "fecha": "2026-11-13",
+      "prov": "chatgpt",
+      "tipo": "hallazgo",
+      "texto": "Cuarto hueco, y de otra naturaleza: 164 imágenes que las conversaciones citan y que no vienen en el export, casi todas subidas por la usuaria en proyectos «Solo proyecto». Tampoco se ven en la web: donde estaban, aparece «Error». No es solo que no te den la copia: lo que diste ya no está"
+    },
+    {
+      "fecha": "2026-11-14",
+      "prov": "chatgpt",
+      "tipo": "respuesta",
+      "texto": "Respuesta a la cuarta réplica: «lo estamos mirando y volveremos con más información en breve». Sin respuesta sobre el fondo"
     }
   ],
   "pruebas": [
