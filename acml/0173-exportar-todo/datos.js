@@ -406,6 +406,12 @@ window.MISION = {
       "prov": "chatgpt",
       "tipo": "respuesta",
       "texto": "Respuesta a la cuarta réplica: «lo estamos mirando y volveremos con más información en breve». Sin respuesta sobre el fondo"
+    },
+    {
+      "fecha": "2026-11-22",
+      "prov": "copilot",
+      "tipo": "hallazgo",
+      "texto": "La solicitud formal del 9-nov sigue en «Se está archivando…» a los 13 días. Microsoft anunció un plazo de 30 días: vence el 9-dic"
     }
   ],
   "pruebas": [
