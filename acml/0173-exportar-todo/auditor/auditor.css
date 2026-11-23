@@ -1,0 +1,46 @@
+/*
+  IAET  ·  https://v0raonline.github.io/iaet/
+  Copyright (c) 2026 V0ra (v0raonline)
+  Licencia CC BY-NC-SA 4.0 — sin fines comerciales. https://creativecommons.org/licenses/by-nc-sa/4.0/
+*/
+
+/* ACML-0173 · Auditor · Lo propio de la herramienta. Las cifras (.totales, .stat) vienen de
+   ../estilo.css, el del expediente; lo institucional, de comun/iaet.css. */
+
+/* Zona de soltar: la ventanilla. Placa clara con borde discontinuo, que se vea como un sitio donde dejar algo. */
+.soltar {
+  display: block; position: relative; margin: 4px 0 0; padding: 28px 16px; text-align: center; cursor: pointer;
+  background: var(--plate); border: 2px dashed var(--line); border-radius: 8px; transition: border-color .15s, background .15s;
+}
+.soltar:hover, .soltar.encima { border-color: var(--accent); background: #fff; }
+.soltar:focus-within { outline: 2px solid var(--accent); outline-offset: 2px; }
+.soltar strong { display: block; font-size: 17px; }
+.soltar span { color: var(--muted); }
+.soltar input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.privado { margin: 12px 0 0; }
+#estado { margin: 12px 0 0; min-height: 1.5em; font-variant-numeric: tabular-nums; }
+#estado:empty { display: none; }
+#estado.error { padding: 6px 10px; border-radius: 4px; background: var(--warn); color: var(--fg); }
+
+/* Cuatro cifras en vez de las tres del resumen del expediente. */
+@media (min-width: 560px) { #cifras.totales { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 820px) { #cifras.totales { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.stat.mal { border-color: var(--sem-rojo); box-shadow: inset 4px 0 0 var(--sem-rojo); }
+
+.bloque { margin: 16px 0 0; padding: 10px 12px; background: var(--plate); border-left: 4px solid var(--line); border-radius: 0 6px 6px 0; }
+.bloque.rojo { border-left-color: var(--sem-rojo); }
+.bloque.ambar { border-left-color: var(--warn); }
+.bloque h3 { margin: 0 0 4px; font-size: 16px; }
+.bloque p { margin: 0; }
+.bloque details { margin-top: 8px; }
+.bloque summary { cursor: pointer; text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 3px; }
+.tabla { max-height: 420px; overflow: auto; margin-top: 8px; border: 1px solid var(--accent-soft); border-radius: 4px; }
+.tabla table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.tabla th, .tabla td { padding: 4px 8px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--accent-soft); overflow-wrap: anywhere; }
+.tabla th { position: sticky; top: 0; background: var(--plate); color: var(--muted); font-weight: 600; }
+.tabla td.id { font: 12px ui-monospace, Consolas, monospace; }
+
+.botonera { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; margin: 16px 0 0; }
+.botonera a { color: var(--fg); text-decoration-color: var(--accent); text-underline-offset: 3px; }
+.nota { margin: 8px 0 0; color: var(--muted); }
+[hidden] { display: none !important; }

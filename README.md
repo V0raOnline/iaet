@@ -36,6 +36,7 @@ iaet/
 └── acml/
     ├── index.html             Página de la División ACML
     └── 0173-exportar-todo/    Expediente ACML-0173: index.html, datos.js y datos.en.js
+        └── auditor/           Herramienta: audita tu export de ChatGPT en el navegador
 ```
 
 El `datos.js` del ACML-0173, y su versión inglesa `datos.en.js`, se generan desde el seguimiento interno, que no se publica, con un script que deja fuera todo lo privado. No se editan a mano.

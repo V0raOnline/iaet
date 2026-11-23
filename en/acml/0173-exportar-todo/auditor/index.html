@@ -1,0 +1,143 @@
+<!doctype html>
+<!--
+  IAET  ·  https://v0raonline.github.io/iaet/
+  Copyright (c) 2026 V0ra (v0raonline)
+  Licencia CC BY-NC-SA 4.0 — sin fines comerciales. https://creativecommons.org/licenses/by-nc-sa/4.0/
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="V0ra (V0raOnline)">
+<meta name="copyright" content="Copyright (c) 2026 V0ra (v0raonline)">
+<link rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+<title>What is missing from your export? ChatGPT auditor — IAET</title>
+<meta name="description" content="Drop the official zip of your ChatGPT export and see what it cites but does not include: images from your library, files you uploaded and what the export does not declare. It is read in your browser: it never leaves your computer.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="IAET · Interface for the Assimilation of Technological Experiences">
+<meta property="og:locale" content="en_GB">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:url" content="https://v0raonline.github.io/iaet/en/acml/0173-exportar-todo/auditor/">
+<meta property="og:title" content="What is missing from your ChatGPT export? · File ACML-0173">
+<meta property="og:description" content="Drop the official zip and see what it cites but does not include. Nothing is uploaded: it is read in your browser.">
+<meta property="og:image" content="https://v0raonline.github.io/iaet/comun/og-card-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="IAET emblem beside the motto “Serious studies and others nobody asked for”">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="es" href="https://v0raonline.github.io/iaet/acml/0173-exportar-todo/auditor/">
+<link rel="alternate" hreflang="en" href="https://v0raonline.github.io/iaet/en/acml/0173-exportar-todo/auditor/">
+<link rel="alternate" hreflang="x-default" href="https://v0raonline.github.io/iaet/acml/0173-exportar-todo/auditor/">
+<link rel="icon" href="../../../../comun/emblemas/iaet.webp" type="image/webp">
+<link rel="stylesheet" href="../../../../comun/iaet.css">
+<link rel="stylesheet" href="../../../../acml/0173-exportar-todo/estilo.css">
+<link rel="stylesheet" href="../../../../acml/0173-exportar-todo/auditor/auditor.css">
+</head>
+<body>
+<nav class="barra-inst ui" aria-label="Institutional navigation">
+  <div class="dentro">
+    <a class="marca" href="../../../">
+      <img src="../../../../comun/emblemas/iaet.webp" alt="" width="36" height="36">
+      <strong>IAET</strong>
+      <span>Interface for the Assimilation of Technological Experiences</span>
+    </a>
+    <ul class="nav-inst">
+      <li><a href="../../../#divisiones">Divisions</a></li>
+      <li><a href="../../">ACML Division</a></li>
+      <li><a href="../">File ACML-0173</a></li>
+      <li><span class="muerto" title="One-stop shop. The shop, yes; the one stop depends on the day.">Online Office</span></li>
+      <li class="idioma"><a href="../../../../acml/0173-exportar-todo/auditor/" hreflang="es" lang="es" title="Versión original en español">ES</a> <span aria-current="true" lang="en">EN</span></li>
+    </ul>
+  </div>
+</nav>
+<main>
+
+  <header>
+    <div class="cabecera">
+      <div>
+        <p class="kicker ui">IAET · ACML Division · File ACML-0173 · Tool</p>
+        <h1>What is missing from your export?</h1>
+        <p class="sub">Drop the official zip ChatGPT sent you. The auditor checks the export against itself: what it cites but does not include, and what it does not say.</p>
+      </div>
+      <img class="emblema" src="../../../../comun/emblemas/iaet.webp" width="280" height="274" alt="Emblem of the IAET: astronaut helmet with a galaxy in the visor, between laurels">
+    </div>
+    <p class="org ui"><strong class="org-nombre">Interface for the Assimilation of Technological Experiences · Ill-Tempered Audits Division.</strong>
+      Self-service tool. The counter takes walk-ins, which is more than they do.</p>
+    <dl class="metadatos ui">
+      <div><dt>File</dt><dd><a href="../">ACML-0173 · You have the right to export everything</a></dd></div>
+      <div><dt>Service</dt><dd>ChatGPT · Grok, Copilot and the rest in the works</dd></div>
+      <div><dt>Where it is read</dt><dd>In your browser. Nothing is uploaded</dd></div>
+      <div><dt>Version</dt><dd>1.0 · translation of the <a href="../../../../acml/0173-exportar-todo/auditor/" hreflang="es">Spanish original</a></dd></div>
+      <div><dt>Type</dt><dd>Tool</dd></div>
+    </dl>
+  </header>
+
+  <section class="card" aria-labelledby="h-soltar">
+    <h2 id="h-soltar">Your export <span class="tag ui">0</span></h2>
+    <p class="desc ui">The zip exactly as you downloaded it, without extracting it. It works with exports of several GB.</p>
+    <label class="soltar ui" id="soltar">
+      <input type="file" id="fichero" accept=".zip,application/zip">
+      <strong>Drop your zip here, or click to choose it</strong>
+      <span>ChatGPT, for now</span>
+    </label>
+    <p class="privado ui"><strong>It never leaves your computer.</strong> The zip is read here, in your browser, piece by piece: no uploads, no accounts, no servers. You can disconnect from the internet before dropping it.</p>
+    <p id="estado" class="ui" role="status" aria-live="polite"></p>
+  </section>
+
+  <section class="card" id="resultado" aria-labelledby="titulo-resultado" hidden>
+    <h2 id="titulo-resultado">Result</h2>
+    <p class="desc ui">Counted on your device. Nothing is estimated: if something cannot be counted, it says so.</p>
+    <div class="totales ui" id="cifras"></div>
+
+    <div class="bloque rojo ui">
+      <h3>What your library cites and the zip does not include</h3>
+      <p id="txt-biblioteca"></p>
+      <details id="det-biblioteca"><summary>See the list</summary><div class="tabla"><table id="tabla-biblioteca"></table></div></details>
+    </div>
+    <div class="bloque rojo ui">
+      <h3>What your conversations cite and the zip does not include</h3>
+      <p id="txt-punteros"></p>
+      <details id="det-punteros"><summary>See by conversation</summary><div class="tabla"><table id="tabla-punteros"></table></div></details>
+    </div>
+    <div class="bloque ambar ui">
+      <h3>What cannot be counted, but is missing</h3>
+      <p id="txt-solo"></p>
+    </div>
+    <div class="bloque ui">
+      <h3>What the export says about itself</h3>
+      <p id="txt-declarado"></p>
+    </div>
+
+    <div class="botonera ui">
+      <button type="button" id="csv">Download the report (CSV)</button>
+      <a href="../">What to do with it: file ACML-0173</a>
+    </div>
+    <p class="nota ui">The report is generated here and saved on your device. You can attach it to a subject access request (GDPR art. 15) or to a complaint. My own reading, not legal advice.</p>
+  </section>
+
+  <footer class="pie ui">
+    <p><strong>Tool for file ACML-0173.</strong> It counts the same things as the tracking register, but on your account: what your export cites in its own inventory and in your conversations, and does not include. What the export does not even cite cannot be counted from here, and it tells you where to look.</p>
+    <p>It reads the zip with its own reader, with no libraries and no connection: the code sits in the same folder and can be read in full.</p>
+    <p class="nota-marcas">ChatGPT and OpenAI are trademarks of their respective owners. This tool is independent and non-profit, with no affiliation to or endorsement from them.</p>
+    <p class="nota-traduccion"><strong>Translator's note.</strong> This English version is offered as a courtesy. The Spanish original is the reference text, and where the two disagree, the Spanish prevails.</p>
+    <p>Published by the Interface for the Assimilation of Technological Experiences (IAET), Ill-Tempered Audits Division (ACML). Do not attempt to find us; they do not answer us either.</p>
+  </footer>
+
+</main>
+<footer class="pie-legal ui">
+  <div class="dentro">
+    <ul class="nav-inst">
+      <li><span class="muerto" title="Drafted by the Standing Committee on Irrelevant Affairs. Pending reading.">Legal notice</span></li>
+      <li><span class="muerto" title="Accessible to everyone except those wearing a helmet">Accessibility</span></li>
+      <li><span class="muerto" title="This page uses no cookies. Not even biscuits.">Cookie policy</span></li>
+      <li><span class="muerto" title="Mailbox closed for lack of complaints">Contact</span></li>
+    </ul>
+    <p>© 2026 IAET · ACML Division. Do not attempt to find us.</p>
+  </div>
+</footer>
+<script src="../../../../acml/0173-exportar-todo/auditor/textos.en.js"></script>
+<script src="../../../../acml/0173-exportar-todo/auditor/zipleer.js"></script>
+<script src="../../../../acml/0173-exportar-todo/auditor/auditor-chatgpt.js"></script>
+<script src="../../../../acml/0173-exportar-todo/auditor/auditor.js"></script>
+</body>
+</html>
