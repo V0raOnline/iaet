@@ -4,19 +4,22 @@
       "slug": "eqnp",
       "nombre": "Estudios Que Nadie Pidió",
       "sigla": "EQNP",
-      "descripcion": "Investigación rigurosa sobre cuestiones que nadie ha planteado. Parodia académica: cada expediente lo declara."
+      "descripcion": "Investigación rigurosa sobre cuestiones que nadie ha planteado. Parodia académica: cada expediente lo declara.",
+      "en": {"nombre": "Studies Nobody Asked For", "descripcion": "Rigorous research on questions nobody has raised. Academic parody: each file says so."}
     },
     {
       "slug": "fms",
       "nombre": "Física de Mundos Simulados",
       "sigla": "FMS",
-      "descripcion": "Estudios en serio sobre la física real que hay detrás de las mecánicas de los videojuegos."
+      "descripcion": "Estudios en serio sobre la física real que hay detrás de las mecánicas de los videojuegos.",
+      "en": {"nombre": "Physics of Simulated Worlds", "descripcion": "Serious studies on the real physics behind video game mechanics."}
     },
     {
       "slug": "acml",
       "nombre": "Auditorías Con Mala Leche",
       "sigla": "ACML",
-      "descripcion": "Auditorías de servicios reales, con datos propios y por las vías oficiales: qué prometen, qué entregan y qué contestan cuando falta algo."
+      "descripcion": "Auditorías de servicios reales, con datos propios y por las vías oficiales: qué prometen, qué entregan y qué contestan cuando falta algo.",
+      "en": {"nombre": "Ill-Tempered Audits", "descripcion": "Audits of real services, with first-hand data and through official channels: what they promise, what they deliver and what they reply when something is missing."}
     }
   ],
   "expedientes": [
@@ -29,7 +32,8 @@
       "fecha": "2026-11-11",
       "url": "acml/0173-exportar-todo/",
       "externo": false,
-      "idiomas": ["es"]
+      "idiomas": ["es"],
+      "en": {"titulo": "You have the right to export everything, except whatever is missing", "resumen": "Tracking log: what ChatGPT, Grok, Copilot, Suno, Flow Music, Claude and Substack deliver when you export your data through the official channel, what is missing and how long they have left to reply."}
     },
     {
       "id": "EQNP-1800/01",
@@ -40,7 +44,8 @@
       "fecha": "2026-10-23",
       "url": "eqnp/exp1800-01/",
       "externo": false,
-      "idiomas": ["es"]
+      "idiomas": ["es"],
+      "en": {"titulo": "Command post of the regulation haematophage", "resumen": "Interactive tool: how much blood and iron, and how many hosts, a hypothetical haematophagous humanoid vertebrate would need, and which parts of its biology have real precedent."}
     },
     {
       "id": "EQNP-0069",
@@ -51,7 +56,8 @@
       "fecha": "2026-10-17",
       "url": "eqnp/0069-ergonomia-del-deseo/",
       "externo": false,
-      "idiomas": ["es"]
+      "idiomas": ["es"],
+      "en": {"titulo": "The Ergonomics of Desire", "resumen": "Joint restriction estimated according to the equipment retained: an interactive tool to explore how much a stormtrooper can move with and without each piece of armour."}
     },
     {
       "id": "FMS-0001",
@@ -63,6 +69,7 @@
       "url": "https://v0raonline.github.io/ThinkingInPortals/",
       "externo": true,
       "idiomas": ["es"],
+      "en": {"titulo": "ThinkingInPortals: the real physics behind Portal", "resumen": "Five interactive simulations to check which rules Portal's physics really follows, and which one stops following them."},
       "repo": "https://github.com/V0raOnline/ThinkingInPortals",
       "nota": "El estudio se queda en su repositorio para no romper los enlaces compartidos: la IAET solo lo enlaza."
     }
