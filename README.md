@@ -97,6 +97,8 @@ El portal marca estas fichas con «repositorio propio ↗». Mientras una URL va
 - `fecha`: ISO `aaaa-mm-dd`. El portal ordena de más reciente a más antiguo.
 - `url`: relativa a la raíz del sitio para los internos; absoluta para los externos.
 - `repo`: opcional.
+- `idiomas`: idiomas en los que existe el expediente, por ejemplo `["es"]` o `["es", "en"]`. El español es el original; la versión inglesa de un expediente interno vive en `en/` + `url`.
+- `en`: opcional, la capa en inglés de la ficha: `{ "titulo": "…", "resumen": "…" }`, y `url` si es un externo con versión inglesa propia. Lo que falte se muestra en español. Las divisiones admiten la misma capa con `nombre` y `descripcion`.
 - `nota`: opcional, uso interno (TODOs); no se muestra.
 
 ### Nueva división

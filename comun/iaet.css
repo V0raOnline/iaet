@@ -96,6 +96,9 @@ a.marca { color: inherit; text-decoration: none; }
 .nav-inst a[aria-current="page"] { text-decoration-thickness: 2px; text-decoration-color: var(--accent); }
 .muerto { color: var(--plate); opacity: .8; text-decoration: underline dotted; text-underline-offset: 3px; cursor: not-allowed; }
 .muerto:hover { opacity: 1; color: var(--warn); }
+/* Conmutador de idioma, último de .nav-inst: el idioma actual en negrita y sin enlace. */
+.nav-inst .idioma { display: flex; gap: 6px; }
+.idioma [aria-current] { font-weight: 700; }
 
 /* Metadatos del documento bajo el título. */
 .metadatos {
@@ -143,7 +146,8 @@ a.externo { text-underline-offset: 3px; }
 .ficha p { margin: 0 0 8px; overflow-wrap: anywhere; }
 .ficha .resumen-ficha { font-size: 15px; }
 .ficha-marcas { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; margin: 0; }
-.provisional { font: 12px system-ui, sans-serif; color: var(--muted); font-style: italic; }
+/* .solo-es: ficha sin traducción en el idioma de la página («Spanish only»). */
+.provisional, .solo-es { font: 12px system-ui, sans-serif; color: var(--muted); font-style: italic; }
 .seccion { margin-top: 28px; }
 .seccion > h2 { margin-bottom: 10px; }
 .catalogo-error { margin: 0; padding: 10px 12px; border-left: 3px solid var(--warn); background: var(--card); }

@@ -28,7 +28,8 @@
       "tipo": "estudio",
       "fecha": "2026-11-11",
       "url": "acml/0173-exportar-todo/",
-      "externo": false
+      "externo": false,
+      "idiomas": ["es"]
     },
     {
       "id": "EQNP-1800/01",
@@ -38,7 +39,8 @@
       "tipo": "parodia",
       "fecha": "2026-10-23",
       "url": "eqnp/exp1800-01/",
-      "externo": false
+      "externo": false,
+      "idiomas": ["es"]
     },
     {
       "id": "EQNP-0069",
@@ -48,7 +50,8 @@
       "tipo": "parodia",
       "fecha": "2026-10-17",
       "url": "eqnp/0069-ergonomia-del-deseo/",
-      "externo": false
+      "externo": false,
+      "idiomas": ["es"]
     },
     {
       "id": "FMS-0001",
@@ -59,6 +62,7 @@
       "fecha": "2026-09-18",
       "url": "https://v0raonline.github.io/ThinkingInPortals/",
       "externo": true,
+      "idiomas": ["es"],
       "repo": "https://github.com/V0raOnline/ThinkingInPortals",
       "nota": "El estudio se queda en su repositorio para no romper los enlaces compartidos: la IAET solo lo enlaza."
     }
