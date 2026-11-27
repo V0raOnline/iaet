@@ -32,7 +32,7 @@
       "fecha": "2026-11-11",
       "url": "acml/0173-exportar-todo/",
       "externo": false,
-      "idiomas": ["es"],
+      "idiomas": ["es", "en"],
       "en": {"titulo": "You have the right to export everything, except whatever is missing", "resumen": "Tracking log: what ChatGPT, Grok, Copilot, Suno, Flow Music, Claude and Substack deliver when you export your data through the official channel, what is missing and how long they have left to reply."}
     },
     {

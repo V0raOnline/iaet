@@ -16,6 +16,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="IAET · Interfaz de Asimilación de Experiencias Tecnológicas">
 <meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="en_GB">
 <meta property="og:url" content="https://v0raonline.github.io/iaet/acml/0173-exportar-todo/">
 <meta property="og:title" content="Tienes derecho a exportar todo · Expediente ACML-0173">
 <meta property="og:description" content="Pulsé el botón de exportar en siete servicios. Lo que falta, lo que contestan y cuánto les queda de plazo.">
@@ -24,49 +25,17 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Emblema de la IAET junto al lema «Estudios serios y otros que nadie pidió»">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="iaet:version" content="1.0">
+<link rel="alternate" hreflang="es" href="https://v0raonline.github.io/iaet/acml/0173-exportar-todo/">
+<link rel="alternate" hreflang="en" href="https://v0raonline.github.io/iaet/en/acml/0173-exportar-todo/">
+<link rel="alternate" hreflang="x-default" href="https://v0raonline.github.io/iaet/acml/0173-exportar-todo/">
 <link rel="icon" href="../../comun/emblemas/iaet.webp" type="image/webp">
 <link rel="stylesheet" href="../../comun/iaet.css">
-<style>
-  /* Semáforo de estado. Siempre como etiqueta con texto: el color solo no basta. [V0-iaet 0ad8ba8b-239b-4476-9661-8b0e80f26230] */
-  :root {
-    --sem-rojo: #7f2a1d;   /* reclamación abierta o export vacío */
-    --sem-verde: #2f5236;  /* cumple */
-  }
-
-  .totales { display: grid; grid-template-columns: 1fr; gap: 12px; margin: 0; }
-  @media (min-width: 560px) { .totales { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-  .stat { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; }
-  .stat .n { font-size: 30px; font-weight: 600; font-variant-numeric: tabular-nums; line-height: 1.1; }
-  .stat .l { color: var(--muted); }
-
-  .sem { display: inline-block; padding: 1px 8px; border-radius: 4px; font: 12px system-ui, sans-serif; white-space: nowrap; }
-  .sem-rojo { background: var(--sem-rojo); color: var(--plate); }
-  .sem-ambar { background: var(--warn); color: var(--fg); }
-  .sem-verde { background: var(--sem-verde); color: var(--plate); }
-  .sem-gris { background: var(--accent-soft); color: var(--fg); }
-
-  .fichas.dos { grid-template-columns: 1fr; }
-  @media (min-width: 700px) { .fichas.dos { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-  .ficha dl { margin: 8px 0 0; display: grid; gap: 6px; }
-  .ficha dt { color: var(--muted); font: 11px system-ui, sans-serif; letter-spacing: .06em; text-transform: uppercase; }
-  .ficha dd { margin: 0; overflow-wrap: anywhere; }
-  .cabeza-ficha { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: baseline; justify-content: space-between; }
-
-  .lista { list-style: none; margin: 0; padding: 0; }
-  .lista li { display: grid; grid-template-columns: 7.5em minmax(0, 1fr); gap: 4px 12px; padding: 8px 0; border-top: 1px solid var(--line); }
-  .lista li:first-child { border-top: 0; }
-  .lista .f { font-variant-numeric: tabular-nums; color: var(--muted); }
-  .lista .t { min-width: 0; overflow-wrap: anywhere; }
-  .lista .meta { display: flex; flex-wrap: wrap; gap: 4px 8px; margin-top: 2px; }
-  .chip { display: inline-block; padding: 0 6px; border-radius: 4px; border: 1px solid var(--line); background: var(--plate); color: var(--fg); font: 12px system-ui, sans-serif; }
-  .chip-aviso { background: var(--warn); border-color: var(--warn); }
-  .filtro { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 0 0 8px; }
-
-  .cuenta { font-variant-numeric: tabular-nums; font-weight: 700; }
-  .vacio:empty::before { content: "Sin registros. Visado ACML: conforme, de momento."; color: var(--muted); font-style: italic; }
-  blockquote { margin: 4px 0; padding-left: 10px; border-left: 3px solid var(--accent); font-style: italic; }
-  @media (max-width: 420px) { .lista li { grid-template-columns: 1fr; } }
-</style>
+<link rel="stylesheet" href="estilo.css">
+<!-- datos.js se genera desde el seguimiento interno y solo trae lo publicable: no editarlo a mano. -->
+<script defer src="datos.js"></script>
+<script defer src="textos.es.js"></script>
+<script defer src="motor.js"></script>
 </head>
 <body>
 <nav class="barra-inst ui" aria-label="Navegación institucional">
@@ -82,6 +51,7 @@
       <li><a href="../../#expedientes-recientes">Publicaciones</a></li>
       <li><span class="muerto" title="Portal en trámite de transparencia. Plazo de respuesta: un mes, ampliable a nunca.">Transparencia</span></li>
       <li><span class="muerto" title="Cita previa obligatoria. No hay citas.">Sede electrónica</span></li>
+      <li class="idioma"><span aria-current="true" lang="es">ES</span> <a href="../../en/acml/0173-exportar-todo/" hreflang="en" lang="en" title="English version">EN</a></li>
     </ul>
   </div>
 </nav>
@@ -174,80 +144,5 @@
     <p>© 2026 IAET · División ACML. No intente encontrarnos.</p>
   </div>
 </footer>
-<!-- datos.js se genera desde el seguimiento interno y solo trae lo publicable: no editarlo a mano. -->
-<script src="datos.js"></script>
-<script>
-(() => {
-  const M = window.MISION;
-  const SEM = { rojo: "sem-rojo", ambar: "sem-ambar", verde: "sem-verde", gris: "sem-gris" };
-  const MESES = ["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"];
-  const nombre = Object.fromEntries(M.proveedores.map(p => [p.id, p.nombre]));
-  const SIN = "Sin comprobar";
-
-  const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-  const enLetra = iso => { if (!iso) return "—"; const [a, m, d] = iso.split("-").map(Number); return d + " de " + MESES[m - 1] + " de " + a; };
-  // Días hasta una fecha, contados en fechas locales para que el cambio de hora no reste uno. [V0-iaet 0ad8ba8b-239b-4476-9661-8b0e80f26230]
-  const dias = iso => { const [a, m, d] = iso.split("-").map(Number); const hoy = new Date(); const h = new Date(hoy.getFullYear(), hoy.getMonth(), hoy.getDate());
-    return Math.round((new Date(a, m - 1, d) - h) / 86400000); };
-
-  function pintar() {
-    document.getElementById("m-actualizado").textContent = enLetra(M.actualizado);
-
-    // Incompleto es todo lo comprobado que no está en verde: el ámbar también tiene su hueco.
-    const comprobados = M.proveedores.filter(p => p.falta !== SIN);
-    const incompletos = comprobados.filter(p => p.estado !== "verde").length;
-    const pendientes = M.proveedores.filter(p => p.falta === SIN).map(p => p.nombre.split(" ")[0]);
-    const abiertos = M.plazos.map(p => dias(p.vence)).filter(d => d >= 0).sort((a, b) => a - b);
-    document.getElementById("totales").innerHTML =
-      '<div class="stat"><div class="n">' + incompletos + " de " + comprobados.length + '</div><div class="l">exports comprobados llegan incompletos' +
-        (pendientes.length ? " (" + esc(pendientes.join(", ")) + ", pendiente)" : "") + "</div></div>" +
-      '<div class="stat"><div class="n">' + (abiertos.length ? abiertos[0] + " días" : "—") + '</div><div class="l">hasta el próximo plazo</div></div>' +
-      '<div class="stat"><div class="n">' + abiertos.length + '</div><div class="l">solicitudes formales en plazo</div></div>';
-
-    document.getElementById("matriz").innerHTML = M.proveedores.map(p =>
-      '<li class="ficha"><div class="cabeza-ficha"><h3>' + esc(p.nombre) + '</h3><span class="sem ' + SEM[p.estado] + '">' + esc(p.estadoTexto) + "</span></div>" +
-      "<dl><div><dt>Vía oficial</dt><dd>" + esc(p.via) + "</dd></div>" +
-      "<div><dt>Formato</dt><dd>" + esc(p.formato) + "</dd></div>" +
-      "<div><dt>Qué trae</dt><dd>" + esc(p.trae) + "</dd></div>" +
-      "<div><dt>Qué falta</dt><dd>" + esc(p.falta) + "</dd></div>" +
-      "<div><dt>Último export analizado</dt><dd>" + enLetra(p.ultimoExport) + "</dd></div></dl></li>").join("");
-
-    document.getElementById("plazos").innerHTML = M.plazos.slice().sort((a, b) => a.vence.localeCompare(b.vence)).map(p => {
-      const d = dias(p.vence);
-      const cuenta = d > 0 ? "quedan " + d + " días" : d === 0 ? "vence hoy" : "vencido hace " + (-d) + " días";
-      return '<li><span class="f">' + esc(p.vence) + '</span><span class="t"><strong>' + esc(nombre[p.prov]) + "</strong> · " + esc(p.base) +
-        " (desde el " + enLetra(p.desde) + ')<span class="meta"><span class="chip' + (d <= 7 ? " chip-aviso" : "") + '"><span class="cuenta">' + cuenta + "</span></span></span></span></li>";
-    }).join("");
-
-    const fp = document.getElementById("f-prov").value;
-    const TIPO = { hallazgo: "hallazgo", envio: "enviado", respuesta: "respuesta", publicacion: "publicado" };
-    // Más reciente arriba; dentro del mismo día, el último apuntado primero.
-    document.getElementById("cronologia").innerHTML = M.eventos.map((e, i) => [e, i]).filter(([e]) => !fp || e.prov === fp)
-      .sort(([a, i], [b, j]) => b.fecha.localeCompare(a.fecha) || j - i).map(([e]) =>
-      '<li><span class="f">' + esc(e.fecha) + '</span><span class="t">' + esc(e.texto) +
-      '<span class="meta"><span class="chip">' + esc(nombre[e.prov]) + '</span><span class="chip">' + esc(TIPO[e.tipo] || e.tipo) + "</span></span></span></li>").join("");
-
-    document.getElementById("pruebas").innerHTML = M.pruebas.map(p =>
-      '<li><span class="f">' + esc(p.id) + '</span><span class="t"><strong>' + esc(p.titulo) + "</strong><br>" + esc(p.demuestra) +
-      '<span class="meta"><span class="chip">' + esc(nombre[p.prov]) + "</span></span></span></li>").join("");
-
-    document.getElementById("terminos").innerHTML = M.terminos.map(t =>
-      '<li><span class="f">' + esc(nombre[t.prov].split(" ")[0]) + '</span><span class="t"><blockquote>' + esc(t.cita) + "</blockquote>" +
-      esc(t.lectura) + '<span class="meta"><span class="chip">' + esc(t.fecha) + '</span><span class="chip">RGPD: ' + esc(t.articulos) + "</span></span></span></li>").join("");
-  }
-
-  const sel = document.getElementById("f-prov");
-  M.proveedores.forEach(p => sel.add(new Option(p.nombre, p.id)));
-  sel.addEventListener("change", pintar);
-  pintar();
-
-  document.getElementById("copiar-cita").addEventListener("click", (e) => {
-    const boton = e.currentTarget;
-    const texto = document.getElementById("cita").textContent.replace(/\s+/g, " ").trim();
-    const hecho = () => { boton.textContent = "Cita copiada"; setTimeout(() => { boton.textContent = "Copiar cita"; }, 1800); };
-    if (navigator.clipboard) navigator.clipboard.writeText(texto).then(hecho, () => {});
-  });
-})();
-</script>
 </body>
 </html>
