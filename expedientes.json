@@ -44,7 +44,7 @@
       "fecha": "2026-10-23",
       "url": "eqnp/exp1800-01/",
       "externo": false,
-      "idiomas": ["es"],
+      "idiomas": ["es", "en"],
       "en": {"titulo": "Command post of the regulation haematophage", "resumen": "Interactive tool: how much blood and iron, and how many hosts, a hypothetical haematophagous humanoid vertebrate would need, and which parts of its biology have real precedent."}
     },
     {
